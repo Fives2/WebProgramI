@@ -34,3 +34,32 @@ Arquivos disponíveis em: `/aula04`.
 ## Aula 5 - Introdução ao JavaScript - Parte 2
 
 Arquivos disponíveis em: `/aula05`.
+
+
+## Aula 6 - JavaScript
+
+Arquivos disponíveis em: `/aula06`.
+
+## Aula 7 - Desenvolvimento back-end com php
+
+Arquivos disponíveis em: `/aula07`.
+
+## Aula 8 - Desenvolvimento back-end com php
+
+Arquivos disponíveis em: `/aula08`.
+
+## Aula 9 - Desenvolvimento back-end com php
+
+Arquivos disponíveis em: `/aula09`.
+
+## Aula 11 - Desenvolvimento back-end com php
+
+Arquivos disponíveis em: `/aula11`.
+
+## Aula 13 - Introdução a orientação a objetos com php
+
+Arquivos disponíveis em: `/aula13`.
+
+## Aula 14 - Introdução a orientação a objetos com php
+
+Arquivos disponíveis em: `/aula14`.
